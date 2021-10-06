@@ -1,0 +1,2 @@
+Welcome to the sychem wiki!
+RGTV |  RESURRECTION GOSPEL | Ministry of the Resurrection Gospel |  It is used in every part of the country to preach the gospel in Ethiopia, to bear witness to the love of Christ for all nations, to lift up those who have fallen by the wayside, and to comfort widows.
